@@ -1,0 +1,38 @@
+# Object
+
+
+## Properties
+
+Name | Type | Description | Notes
+------------ | ------------- | ------------- | -------------
+**archived** | **bool** | Whether the object is archived | [optional] 
+**icon** | [**Icon**](Icon.md) |  | [optional] 
+**id** | **str** | The id of the object | [optional] 
+**layout** | **str** | The layout of the object | [optional] 
+**name** | **str** | The name of the object | [optional] 
+**object** | **str** | The data model of the object | [optional] 
+**properties** | [**List[PropertyWithValue]**](PropertyWithValue.md) | The properties of the object | [optional] 
+**snippet** | **str** | The snippet of the object, especially important for notes as they don&#39;t have a name | [optional] 
+**space_id** | **str** | The id of the space the object is in | [optional] 
+**type** | [**Type**](Type.md) |  | [optional] 
+
+## Example
+
+```python
+from anytype_openapi_client.models.object import Object
+
+# TODO update the JSON string below
+json = "{}"
+# create an instance of Object from a JSON string
+object_instance = Object.from_json(json)
+# print the JSON string representation of the object
+print(Object.to_json())
+
+# convert the object into a dict
+object_dict = object_instance.to_dict()
+# create an instance of Object from a dict
+object_from_dict = Object.from_dict(object_dict)
+```
+[[Back to Model list]](../README.md#documentation-for-models) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to README]](../README.md)
+
+
