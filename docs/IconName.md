@@ -700,91 +700,89 @@ The name of the icon
 
 * `IconNameSync` (value: `'sync'`)
 
-* `IconNameTabletLandscape` (value: `'t.txt'`)
+* `IconNameTabletLandscape` (value: `'tablet-landscape'`)
 
-* `IconNameTabletPortrait` (value: `'tablet-landscape'`)
+* `IconNameTabletPortrait` (value: `'tablet-portrait'`)
 
-* `IconNameTelescope` (value: `'tablet-portrait'`)
+* `IconNameTelescope` (value: `'telescope'`)
 
-* `IconNameTennisball` (value: `'telescope'`)
+* `IconNameTennisball` (value: `'tennisball'`)
 
-* `IconNameTerminal` (value: `'tennisball'`)
+* `IconNameTerminal` (value: `'terminal'`)
 
-* `IconNameText` (value: `'terminal'`)
+* `IconNameText` (value: `'text'`)
 
-* `IconNameThermometer` (value: `'text'`)
+* `IconNameThermometer` (value: `'thermometer'`)
 
-* `IconNameThumbsDown` (value: `'thermometer'`)
+* `IconNameThumbsDown` (value: `'thumbs-down'`)
 
-* `IconNameThumbsUp` (value: `'thumbs-down'`)
+* `IconNameThumbsUp` (value: `'thumbs-up'`)
 
-* `IconNameThunderstorm` (value: `'thumbs-up'`)
+* `IconNameThunderstorm` (value: `'thunderstorm'`)
 
-* `IconNameTicket` (value: `'thunderstorm'`)
+* `IconNameTicket` (value: `'ticket'`)
 
-* `IconNameTime` (value: `'ticket'`)
+* `IconNameTime` (value: `'time'`)
 
-* `IconNameTimer` (value: `'time'`)
+* `IconNameTimer` (value: `'timer'`)
 
-* `IconNameToday` (value: `'timer'`)
+* `IconNameToday` (value: `'today'`)
 
-* `IconNameToggle` (value: `'today'`)
+* `IconNameToggle` (value: `'toggle'`)
 
-* `IconNameTrailSign` (value: `'toggle'`)
+* `IconNameTrailSign` (value: `'trail-sign'`)
 
-* `IconNameTrain` (value: `'trail-sign'`)
+* `IconNameTrain` (value: `'train'`)
 
-* `IconNameTransgender` (value: `'train'`)
+* `IconNameTransgender` (value: `'transgender'`)
 
-* `IconNameTrashBin` (value: `'transgender'`)
+* `IconNameTrashBin` (value: `'trash-bin'`)
 
-* `IconNameTrash` (value: `'trash-bin'`)
+* `IconNameTrash` (value: `'trash'`)
 
-* `IconNameTrendingDown` (value: `'trash'`)
+* `IconNameTrendingDown` (value: `'trending-down'`)
 
-* `IconNameTrendingUp` (value: `'trending-down'`)
+* `IconNameTrendingUp` (value: `'trending-up'`)
 
-* `IconNameTriangle` (value: `'trending-up'`)
+* `IconNameTriangle` (value: `'triangle'`)
 
-* `IconNameTrophy` (value: `'triangle'`)
+* `IconNameTrophy` (value: `'trophy'`)
 
-* `IconNameTv` (value: `'trophy'`)
+* `IconNameTv` (value: `'tv'`)
 
-* `IconNameUmbrella` (value: `'tv'`)
+* `IconNameUmbrella` (value: `'umbrella'`)
 
-* `IconNameUnlink` (value: `'umbrella'`)
+* `IconNameUnlink` (value: `'unlink'`)
 
-* `IconNameVideocamOff` (value: `'unlink'`)
+* `IconNameVideocamOff` (value: `'videocam-off'`)
 
-* `IconNameVideocam` (value: `'videocam-off'`)
+* `IconNameVideocam` (value: `'videocam'`)
 
-* `IconNameVolumeHigh` (value: `'videocam'`)
+* `IconNameVolumeHigh` (value: `'volume-high'`)
 
-* `IconNameVolumeLow` (value: `'volume-high'`)
+* `IconNameVolumeLow` (value: `'volume-low'`)
 
-* `IconNameVolumeMedium` (value: `'volume-low'`)
+* `IconNameVolumeMedium` (value: `'volume-medium'`)
 
-* `IconNameVolumeMute` (value: `'volume-medium'`)
+* `IconNameVolumeMute` (value: `'volume-mute'`)
 
-* `IconNameVolumeOff` (value: `'volume-mute'`)
+* `IconNameVolumeOff` (value: `'volume-off'`)
 
-* `IconNameWalk` (value: `'volume-off'`)
+* `IconNameWalk` (value: `'walk'`)
 
-* `IconNameWallet` (value: `'walk'`)
+* `IconNameWallet` (value: `'wallet'`)
 
-* `IconNameWarning` (value: `'wallet'`)
+* `IconNameWarning` (value: `'warning'`)
 
-* `IconNameWatch` (value: `'warning'`)
+* `IconNameWatch` (value: `'watch'`)
 
-* `IconNameWater` (value: `'watch'`)
+* `IconNameWater` (value: `'water'`)
 
-* `IconNameWifi` (value: `'water'`)
+* `IconNameWifi` (value: `'wifi'`)
 
-* `IconNameWine` (value: `'wifi'`)
+* `IconNameWine` (value: `'wine'`)
 
-* `IconNameWoman` (value: `'wine'`)
-
-* `&#39;woman&#39;` (value: `'woman'`)
+* `IconNameWoman` (value: `'woman'`)
 
 [[Back to Model list]](../README.md#documentation-for-models) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to README]](../README.md)
 
