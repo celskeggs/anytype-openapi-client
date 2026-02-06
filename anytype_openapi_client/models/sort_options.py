@@ -29,8 +29,8 @@ class SortOptions(BaseModel):
     """
     The sorting options for the search results
     """ # noqa: E501
-    direction: Optional[SortDirection] = SortDirection.NUMBER_Desc
-    property_key: Optional[SortProperty] = SortProperty.NUMBER_LastModifiedDate
+    direction: Optional[SortDirection] = SortDirection.Desc
+    property_key: Optional[SortProperty] = SortProperty.LastModifiedDate
     __properties: ClassVar[List[str]] = ["direction", "property_key"]
 
     model_config = ConfigDict(
@@ -84,8 +84,8 @@ class SortOptions(BaseModel):
             return cls.model_validate(obj)
 
         _obj = cls.model_validate({
-            "direction": obj.get("direction") if obj.get("direction") is not None else SortDirection.NUMBER_Desc,
-            "property_key": obj.get("property_key") if obj.get("property_key") is not None else SortProperty.NUMBER_LastModifiedDate
+            "direction": obj.get("direction") if obj.get("direction") is not None else SortDirection.Desc,
+            "property_key": obj.get("property_key") if obj.get("property_key") is not None else SortProperty.LastModifiedDate
         })
         return _obj
 

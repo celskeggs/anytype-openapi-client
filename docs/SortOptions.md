@@ -6,8 +6,8 @@ The sorting options for the search results
 
 Name | Type | Description | Notes
 ------------ | ------------- | ------------- | -------------
-**direction** | [**SortDirection**](SortDirection.md) |  | [optional] [default to SortDirection.NUMBER_Desc]
-**property_key** | [**SortProperty**](SortProperty.md) |  | [optional] [default to SortProperty.NUMBER_LastModifiedDate]
+**direction** | [**SortDirection**](SortDirection.md) |  | [optional] [default to SortDirection.Desc]
+**property_key** | [**SortProperty**](SortProperty.md) |  | [optional] [default to SortProperty.LastModifiedDate]
 
 ## Example
 
